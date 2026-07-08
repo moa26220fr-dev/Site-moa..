@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOA.26220</title>
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIk1PQS4yNjIyMCIsICJzaG9ydF9uYW1lIjogIk1PQSIsICJkZXNjcmlwdGlvbiI6ICJMZSBwcm9maWwgb2ZmaWNpZWwgZGUgTU9BLjI2MjIwIiwgInN0YXJ0X3VybCI6ICIuIiwgInNjb3BlIjogIi4iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgImJhY2tncm91bmRfY29sb3IiOiAiIzE3MEQyMiIsICJ0aGVtZV9jb2xvciI6ICIjMjQxNTMzIiwgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwgImljb25zIjogW3sic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBSUFBQURkdnZ0UUFBQUk2VWxFUVZSNG5PMmR5VzlWWlJpSDN6dlFraXJSTkRRNEVBeUdEZE9Hb2dSQ2kxQ0dSTVJBcXpzVFZpU3VIUDRKRTFmK0FheWF1S1VpZ3duU2dnVU1LQ2lKRWFkSVpGQUNDSXFBaGRJN3VEaDQ3KzI5Wi9qT053Ky9aMFZveXowOTc5UGYrMzdmK1c0cExPbnJKd0I0S1pxK0FPQTJFQWdJQVlHQUVCQUlDQUdCZ0JBUUNBZ0JnWUFRRUFnSVVUWjlBVlp3YW5RK3gxZXQzMzFMK3BVNFJ5RzBuV2crVjlnSnpTci9CVkp0VERyZSsrU3RRR2E5NmNSWGs3d1NpRnVhb1QxVEhGODFzYmVINytWOGtza1RnZGpWNFhPRkhYYXIvTkRJYllFWXZWRXRUUktNTWpsdGtxc0NaYXBqU3Bva01tVnlWQ1AzQkVwWHh6WnZPa2szeVRtTlhCSW9SUjM3dmVra3hTU0hOSEpESU0vVWFjVjFqV3dYS0VrZDE3M3BKTWtreXpXeVY2QncxR25GT1kwc0ZTaldIci9WYVNWV0l6c2RzazZnd05WcHhRbU43RG9QQkh0YWlmM0diWHZHWjBzQ1FaMFViSTRpS3dUcXRBZnFkTktwa1EwT21XOWhzSWVSenR0aVF6c3ptVUJvV3h6WTFzNk1DWVRnRWNHZWRtYW1oY0VlUWV4cFp3WUVnajFTc01RaDNTMnM3WnVFT3VLMHRUUE52VXhyQXNFZUZiVGRSczA1cEU4ZzJLTU9ndzVwRWdqMnFNYVVRem9FZ2oxNk1PS1Fjb0ZnajA3ME82UldJTmlqSDgwT0tSUUk5cGhDcDBPcUJJSTladEhta0JLQllJOE42SEZJK1JBTmV3eWk0ZWJMRjhpR1F5b2dGaFdsa1N3UW1wZHRxRzVrTWdXQ1BYYWkxQ0ZWTXhEc3NRcDE1WkFtRUVZZmg1QllMRGtDb1huWmo2SkdKcitGd1I1clVWRWFDUUsxdWd4N0xLZTFRRkpDU0ZRZ2pENU9JMTQrbVMwTThlTUVjc3NrSkJEaXh3TUVpeWd0Z1JBL0RpR3hXUHdDWVhaMkdsblR0UGxmcmdDY2hsTWd4SThIU0FraEpCQVFna2NneEk4M2lJY1FFZ2dJa1ZzZ3hJOW5DSVlRRWdnSWtVOGdiRDE3VDk0Uzh5Y1ErcGMzaUpRU0xRd0lrVU1nak04ZXd6MUtJNEdBRUt3Q1lYd09Ddlp5OHlRUStwZVg4SlVWTFF3SUFZR0FFRXdDWWYwVkNCeHJNU1FRRUtKcytnS1VzR05EK2IyM3VoZy8rYU9QSHgyYXJQQzkwQWZ2ZEs5WldXTDg1T0gzSC94enY4NzNRdGFTblVEZUwrQkhoc3FGQXM4WExseFFlSGtGcXowdXdsTDZmQzNNeXdGbzBiUEYxY3Q0UEJqZVBJZlBQSnZKVzJMTVFFUkVJNXR6dC9JbmV3cmIxdm81QU9RQ0FoRVJyVjVlV3ZSTXZsdXhmYkE4dDF2UjViZ0VCQ0lpS2hSb09FOElsWXEwYXlQaWh5aFRvSEIyZ0xhdUxjL3JZWjFvQnZwTGZiM2VqVC8vazJzM0NBbjBtTzR1Mmo3SUdpcHZiSm1qOUdJY0FnSTEyYm14WEdLNEg4dGVMQzVkalB2MkdOeUlKbjI5aFlIKzdQWDhDT0tuQlFnMGk1SE5HWEwwOVJZR1Z2bThlWmlYUUFXYVNYaDBrZG1lZG0xS2JITkovNmJmQkNyUThhOHI5WVNuVWlrZGFtNDN2VG9RUDJqL2ZxUCt5K1dhbEd0eml6U0JQRjdEWDdsZVAzZWhHdnVod2Y3Uy9LZmpsK2piMWlVdTljZkdaNUtNZEJIMmxYeWdDVVJFKzhialcwNnBTRHMzeGNSTW9VRERRL0hoZEgrcWZ1UjBrQTBzWklIT1hxaGV2aGJmZEY0YkxIZDNxTEptWlduaGd2ajRPWHl5OG5CYTd0VTVRN2dDRWRIWVJIeHN6SHVpc0dWZGV3Z2xQWEN0MW1qL3NVRGpod0lYNk9qcHl0MkVFMTdEczd2WTR1ZUxxNWJHcjk1UGZsdTkrWmRINDA5T2doWm9lb1lPbllnUGp4ZWVLNzYwdkdsTXlubVBmZU16OHEvTUhZSVdpSWoySDY5VTRsZGpUV21lbmxjWVdoTXYwSSsvMVg2NEdPTHF2VUhvQXQyK1U1ODhGeDlDalVOQ08xNHBkeVhzRGUwN0duVDhFQVNpNVBWOGRFaW9YS2JYTjhUSHo1OS8xMDk4a3hCZndZQlRVZlR6cGRyM3Y5WldMSW41V2RxNnRuejFlcTMzcWZqVisvNWpsV3JRN1lzSUNSU1JOQWgzZDlIYmI4YS9QV2o2RVIxT0dNQ0RBZ0lSRVowNlg3MXhPMzRwWGt5NFE1K2ZydHliQ25mMTNnQUNFUkhWYXZSSm5zM0FlcDNHRWlhbjBJQkFqL25zWk9VQjgrT0lzeGVxVjY0SFAvNFFFUVJxOE8rRCtwRXZXVU1sYWVFV0lCQ295ZGdFMDVHTVM5ZHFTVWRCQWdRQ05mbmpadjNNZDlsbVlQcHBCUUxOSXJNMzNiMWZIejhEZ1pxa0NiUis5NjNHbnlmMjlxaS9HUE9jLzZsNjhXcmFkSHh3c2pJZHdOT0wxbkszYXRBSkVxaWRwRU5DUkZTcDBxZGZJSDVtQVlIYW1maXFjdWRlL0N3OWVhNXkrdzQyRDJjQmdkcVpxZENCaEpqQjZyMFRQRXlOWWZUQXpPaUJBQ1lkR1NDQmdCQVFDQWlSSVZDQUszbkF2b1luSkJBUUJBSUJJU0FRRUNLZlFCaUR2Q2R2aWJNRnloeWpnSyt3bE43UGpjU0RrNVdEdlAvOUJUZnZmdmhROHl2YUFHWWdJQVNUUU5nTkNvUmNPMEFSU0NBZ0JBUUNRdkFJaEM3bUpYeGxaUlVJaS9tZ1lDODNXaGdRSW9kQVdJdDVETWY2S3dJSkJJVGdGd2doNUEwaXBjd25FRVpwNzhsYllyUXdJRVJ1Z1RCS2V3YjMrQnlCQkFKQzhBaUVFUElHd2ZnaEpCQVFoRk1naEpBSGlNY1BJWUdBSVB3Q0lZU2NSa3I4a01RRWdrTU9JYkZZUWdKaFk5b0RCSXNvY3daQ0NEbUIzREtKQ29RUWNocng4a2xJSUV6VERpRnJkbTRnZnhrUGg2eEZSV25rQ05UbU1oeXlrTGFpeUpvOXBDVVFoaUdIa0Znc1ZUdlJDQ0dyVUZjT21RS2hrZG1Kb3VZVklUbUI0SkJ0S0xXSFZMUXdERVBXb3FJMHlwL0dJNFFNb3VIbUt4RUlqY3dHVkRldkNGVUpCSWZNb3NjZVV0ckM0SkFwdE5sRHFtY2dPS1FmbmZhUWhpRWFEdWxFc3oyazUwdzBITktEZm50STI2RjZPS1FhSS9hUXpuZGx3Q0YxbUxLSE5MK3RCdzZwd0tBOVJGUlkwdGV2OC9XSTZOVG8vTGEvR2RvenBma2EvS0R6SjFEL2N5UURieXpzL0NZUlJSellZQStaZW1jcUhCTEVFbnZJU0F0cjBObkxDTzBzaTlpZk5JTW5JRXdLRklHUmlCMTdncWVCK1YrdWdIYkdpSVgya0EwSkZJRjJsb0p0YmFzVld3U0tnRVp0Mkt4T2hQa1cxa3JzclFtMm85bHZEOW1XUUEwQ2p5SW4xSW13VkNCS2NJaDgxeWdwYnUyMGgyd1dLQ0ljalp4VEo4SjJnU0tTTkNMM1RVcVo4Q3hYSjhJTmdTSTgwOGgxZFNKY0VpZ2lSU055d2FUMFJhVkQ2a1M0SjFCRXVrWmtuMG1abXhIT3FSUGhxa0FSbVJwRm1KS0pjUWZMVVhVaTNCYW9BYU5KcEY0bTltMVBwNzFwNElsQUVld2F0Y0ZuRmZjV3VSL3FSSGdsVUN2Y01pbkNKMmxhOFZhZ0JtWk44dFdiQnY0TDFJWnFuN3czcG8zZ0JJcUZ6NnJRWElrRkFnRWg3RG9QQkp3REFnRWhJQkFRQWdJQklTQVFFQUlDQVNFZ0VCQUNBZ0VoL2dPMXZHd3FzT0lzK3dBQUFBQkpSVTVFcmtKZ2dnPT0iLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9LCB7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQUlBQUFCN0drT3RBQUFZNWtsRVFWUjRuTzNkMjVObFZYM0E4ZDA5UFNBZ0JnWFVlSTF4SkZnU2lHaEVFQTNER0V0UnVmZ1BXS2tLK1M5U2xlUTE3M254eWNlOENNaEZ5Z2pJVlJGQlFVVlJFQU9DUkVDdURyZSs1S0Z4aEdHbVo1K3oxMTdydDliNmZCNVRzZWRvbi9QNzdyWDI2bjFXOXB6OHNRR0EvcXlXZmdFQWxDRUFBSjBTQUlCT0NRQkFwd1FBb0ZNQ0FOQXBBUURvbEFBQWRFb0FBRG9sQUFDZEVnQ0FUZ2tBUUtjRUFLQlRBZ0RRS1FFQTZKUUFBSFJLQUFBNkpRQUFuUklBZ0U0SkFFQ25CQUNnVXdJQTBDa0JBT2lVQUFCMGFxMzBDNERFYnZuNlNUUDk1SE8vK3NSTVB4bUtXTmx6OHNkS3Z3Wll3SHp6ZlRxRm9DNENRRkNSQi8yaWhJR1lCSUFRV2hyM1kwZ0NFUWdBWmZRMjhYZW1CeFFoQUdSaTRvK25CK1FoQU16STBKOU9ESmlQQUpDWW9UOGZNU0F0QVNBQlF6OC9NV0E2QVdCNTVuNEVTc0RTQklERkdQcVJpUUVMRVFCR01mZnJvZ1NNSVFEc3BNYTV2Ky9TL1RQOTVPdStkdXhNUDNrK1NzQU9CSUJEaUR6MzU1dnYwMFV1aEJMd1JnTEE2NFFhL1pGbi9YaWhxaUFEdkpZQU1Bd3g1bjRiNDM2TUNFbFFBZ1lCNkZ6WnVkL1B4TjlaMlI0b1FjOEVvRk5GUnIrSlAwYVJIc2hBbndTZ081bEh2NkUvUmVZWXlFQnZCS0FYT2VlK29UK0huREZRZ2s0SVFQdXlqWDV6UDQ5c0paQ0I1Z2xBeXpLTWZrTy9yQXd4a0lHR0NVQ2I1aDc5NW40MGM1ZEFCcG9rQUsyWmRmU2IrL0hOV2dJWmFJd0F0R08rMFcvdTEyaStFc2hBTXdTZ0JUT05mbk8vRFRPVlFBWWFJQUIxTS9vWlNRWjRJd0dvMVJ5ajM5enZ3Undsa0lGS0NVQjlqSDZta3dFR0FhaEw4dEZ2N3BPOEJESlFFUUdvZzlIUHJHU2dUd0pRZ2JUVDMram5jTkptUUFQaUU0RFFFbzUrYzUveEVwWkFCaUlUZ0tDTWZvcVRnZVlKUUVTcHByL1J6M1NwTXFBQkFRbEFMRVkvTWNsQWt3UWdrQ1RUMytoblBra3lvQUZ4Q0VBSVJqOFZrWUZtQ0VCaFJqK1Zrb0VHckpaK0FWMHovYWxYa2pkZXpxK3E1bzJzQUlxWi90WTMrb2xnK2xMQU9xQVVBU2pBNktjOU1sQWpBY2h0NHZRMytvbHNZZ1kwSURNQnlNZUZQejJ3RktpSUFHVGl3cCt1V0FwVVFRQnltREw5alg3cU5TVURHcENCQU16TGhUK2RzeFNJVEFCbTVNSWZ0bGtLeE9RUHdlWmkrc01CVTk3Uy9saHNQbFlBNlJuOWNEaVdBcUZZQVNSbStzTU9MQVZDc1FKSWFlazNxTkZQYjVaZUNsZ0hKR1FGa0l6cEQrTXQvYmEzRGtqSUNpQUIyejZ3SExjRXloS0FxVno0dzBTMmcwcXhCVFNKNlEvVDJRNHFSUUNXWi9wREtocFFoQzJnSlMzM3RqUDZZV2ZMYlFmWkMxcU9GY0F5VEgrWXlYSWZFK3VBNVZnQkxNYTJEMlRndG5BZUFyQUFGLzZRaysyZ3Vka0NHc3YwaDh4c0I4MU5BRVl4L2FFSURaaVZBQnlaNlE4RmFjQjhCT0FJVEg4b1RnTm00aWJ3VHBaNEF4bjlNSjhsYmd1N0o3d0RLNERETXYwaG1pVStZdFlCT3hDQVF6UDlJU1lOU0VnQURzSDBoOGcwSUJVQk9KanBEL0ZwUUJJQzhEcW1QOVJDQTZZVGdEOHovYUV1R2pDUkFMeks5SWNhYWNBVUFqQU1wai9VVEFPV0pnQ21QMVJQQTViVGV3Qk1mMmlEQml5aDZ3Q1kvdEFTRFZoVTF3RllsT2tQd2ZtUUxxVGZBQ3hhZm04c3FNS2lIOVdlRndHZEJzRDBoNFpwd0VnOUJzRDBoK1pwd0JqZEJjRDBoMDVvd0JIMUZRRFRIN3FpQVR2cktBQ21QM1JJQTNiUVVRQVdZdnBETTN5Y0Q2ZVhBQ3hVZFc4WGFNeENIK3ArRmdGZEJNRDBCelRnamRvUGdPa1BiTk9BZ3pRZWdCNStoY0JNbWg4Z2pRZGdJUzcvb1hrKzVxL1ZjZ0JzL2dCdlpDUG9nR1lEWVBvRGg2TUIyOW9NZ09rUDdFd0RobFlETUo3cEQ5M3k4Vzh3QUsyMkdpaW95Y0hTV2dCcy9nRGpkYjRSMUZRQVRIOWdVVDAzb0trQWpHZjZBd2QwT3hEYUNVQmpaUVppYW1uVU5CSUFtei9BRkgxdUJEVVNnUEZNZitDUU9od09MUVJnZkkwNy9BVUQ0NDBmRVcwc0Fxb1BRQnUvQnFBNkRReWZ1Z05nNng5SXE2dWJBWFVIWUR6VEh4aXBuM0ZSY1FCcy9RTXo2ZVJtUU1VQkFHQ0tXZ1BnOGgrWVZRK0xnQ29EWVBvREdUVGZnQ29EQU1CMDlRWEE1VCtRVGR1TGdNb0NZUG9EbVRYY2dNb0NBRUFxTlFYQTVUOVFSS3VMZ0pvQ01KTHBEeVRYNUdDcEpnQjFkUlhvVmtYRHFvNEEyUHdCaW10dkk2aU9BQUNRWEFVQmNQa1BCTkhZSXFDQ0FJeGsrZ01adERScW9nZWdpb29DdkZIODhSVTlBQ08xMUdRZ3VHWUdUdWdBeE84bndBNkNEN0hRQVJpcG1Sb0R0V2hqN01RTlFQQnlBb3dSZVpURkRjQkliWFFZcUU0RHd5ZG9BRVkyczRGZkFGQ3ZrU01vN0NJZ2FBQUFtRnZFQUxqOEIycFI5U0lnWWdBQXlDQmNBRnorQTNXcGR4RVFMZ0FBNUJFckFDNy9nUnBWdWdpSUZRQUFzZ2tVQUpmL1FMMXFYQVFFQ2dBQU9VVUpnTXQvb0hiVkxRS2lCQUNBekVJRXdPVS8wSWE2RmdFaEFnQkFmZ0lBMEtueUFiRC9BN1Nrb2wyZzhnRUFvSWpDQVhENUQ3U25sa1dBRlFCQXAwb0d3T1UvMEtvcUZnRldBQUNkRWdDQVRoVUxnUDBmb0czeGQ0R3NBQUE2RlRvQUx2K0JxZ1VmWW1VQ1VQejBLMEFjcFVaaTZCVUFBUE1wRUFDM2Y0RitSTDRWYkFVQTBLbWdBWEQ1RHpRajdFRExIUUMzZndFT0tmOTRETG9DQUdCdUVRTVFkcmtFc0p5WVl5MXJBT3ovQU93Zzg1Q011QUlBSUlOd0FZaTVVQUtZS09Cd3l4Y0ErejhBUjVSelZJWmJBUUNRUjZ3QUJGd2lBYVFTYmNURkNnQUEyV1FLZ0JzQUFDTmxHNWlCVmdEUkZrY0F5WVVhZElFQ0FFQk9PUUpnL3dkZ0lYbkdwaFVBUUtmV1NyK0FWNFhhRitPSWp0bzlmT3UvanMzLzcxNzY3eS8rK3JlYitmL2RrWTdlUGZ6M2Z4NXovSEVybWYvZGYvclhGeDk2TE83L0xCeGszNlg3ci90YWdZL1BHMWtCVUpPTHo0OXl5WEpJbi8za1d2N3BEMHViUFFCdUFKRFFaODlhTy83WXVCTTJlSitvUzRiaEdXSUZZUCtIa1k0K2F2akNwNE1PMlRQK1p0ZGZ2eWZFQjRyNGdndzk3MWNxYzlGNWF5c2gxd0JmMlJlMFRIQTRBa0JsM25uU3l0bW43eXI5S2c3MjlyZXRuSE5HdUZjRk81czNBRzRBTUlkTDRsMXJYN3gzYmRYVkZLbk5QVUxMdjJlRDdJVlJrVE0vdk90OTd5ei8xajNnNk4zREJWSHZUQkJXaE5FWDZGTUU0NFU2YjdQUDZVL3FKQUJVNlhQbnJCMTdUSlNaZTBta0dzRjRNd2JBRFFEbWM4elJ3K2ZQQ1hIVDlZeFRWcDMrWkQ2ekR0TENiOXdJdTJCVTZxSzl1eU9jQjcxazMrN1NMNEZhRlIrQXJseW8xWHZlc2ZMeGp4UmVCSno4dHBWUC9WMkloUWdzUVFDb1dQSE5kNmMvcVpvM0x4WDd4R203M25WeXNXMmdvM1lQRjV6cjlpOFZteXNBN2dDVHdjcktjTkhlWWx2dys4NWFlOHViQTl5Rm9IWHpqZE9TSzREaU4wQm93QmZPM2ZXbW84djgwOFUzb0doQTJURm9DNGk2SFhmTXlqOStzc0FnUHYyVTFRKysxOGVIdW5rSFU3MGlmeFhzOUNjTkVBQ3E5MWZ2V3Yzb3FWblBZcDc4dHBWem5mNmtmck1Fd0IxZ01zdThIWC9SZVU1L2t0Vk1RN1hZdTlnZFlCSTYrNHhkN3pneDA0R2NvM1lQWC9Uc1Q5SXBPQXhkeHRDQzFkWGh3dk15RFdXblAybUdBTkNJQzg1ZE95ckxmZGxRVDZLR0tRU0FScnpselN2N3pwcDlOSjkreXVvZXB6OXBoYmN5N2Nod2JYN0orVTUvMG83MEFYQUVpRkwydkhmMXREMHpYdE9jL05hVlQzM1U2VS9LbUdPMGxsa0JPQUxFVEdiOSs2d0x6MXZiWmMzTURFcU5SRzlubXZMcE0zZWRlTUlzUjNTTzJqMTg4VE51LzlJVUFhQXB1MWFITC8vRExHTjYzMWxyZitIMEoyMFJBRnJ6cGMrc3JjMlFBS2MvYVk4QTBKcTN2bVhsdkk4bkh0Wi8reUduUDJtUTl6U3gzUFBMemVrL0pQbWpnYjZTNHQ3eTA4OXRQZlJZZ3Y5MmtJb0FFTXRsMTc4eS9ZZWMrb0hWVXorUTdMMmQ2dlRuVlRldHY1TGd2eHdra3pnQVkwNnFPZ1BLRG02N2UrT3hKN2VtLzV5TDl5WmJCQ1E1L2JteE9Yenp1K3NwWGc1dEdqTVlrLzhwZ0JVQXNXeHREdCs4SWNHZzNQdjNheWNjbitEUXp1NjFOS2MvYjc1ejQ4bW5FNFFORWhJQXdybm01dldYWHA3NlE5YldoaStsR055cFRuOSs0enE3UDRRakFJVHozUDZ0Nzl5ZVlCSHc1UlJiTjBudUovL3FvYzJmUGVEMkwrRUlBQkZkZGwyQ0FKeDB3c3FuejV4MDgvYTBQYXQ3M3BmZ001TGt2dzRrSndCRTlPQWptM2ZmdHpIOTUweDhORkNTMDUvUFBMOTEvUThFZ0lnRWdLQXV1ejdCMER4dHovSi93SFhTQ1N2blRsdEFiTHY2cHZWWHpIOUNFZ0NDdXZYSEc3Ly9RNHJ6b010dTRsKzAxK2xQR2ljQUJMVzVPVnlSNGp6bytXZXRIWC9jd3NkNGRxOE5GNlQ0NXZkYjd0cDQvQ21uUHdsS0FJanJtbHZXWDVwOGVQTG8zY3VNOHZNL2tlYlBDSkw4WVRQTVJBQ0k2OW5udDY1UGNSNzBvdlBXVmhkOHAxK3lMOEhsLy8wUGIvN2tWMDUvRWxmS0FIZ09CTWtsdVJYOGpoTlh6ajVqZ2R1NXArMVovVkNLMDUrWHAzang5Q1AvMHlDc0FBanRnVVFYMFF2OVBWZVM3NVY4OXZtdDYxSXNYMkErQWtCMFNSNmk4TkZUZDczL1hhUGU3ZFAvZkd6YjFUZXZ2MnovbjlnRWdPaHUvVkdhZ3pRam53K2E1Tm1mbTA1L1VnTUJJTHBVUitrL2QvYmFjY2NjNFdCUHFtZC9wdm9qQnBpVkFGQ0JxMjlLc0ozeXBxT0h6My9xQ0hzN2UxT2QvdlRzVDJvZ0FGVGdtZWUzYnJnanhYblF2YnRYZGh6dlNaNzkrZUFqbTNlbitHSkxtSnNBVUlja0Q5Ujg5OXRYUG5IYVlSY0JwKzFaUGVYOW52MUpSd1NBT3Z6cW9jMmYzai92ZWRCTHprOXcrdk81L1Z2ZitiNEFVQWNCb0JwSkhxdnc4WS9zZXZmYkQ3RU5kR0tpWjM5ZWMzT0N4MWRBSGdKQU5XNitjK09KeVYrcnU3SXlYSHlvSy8wTHoxdGJtenovdDdiU2ZLRXg1Q0VBVkdOamM3Z3l4WG5RejUrejY1aWpYL2QvMlozb0M0UnYrL0hHWTA4Ni9VazFCSUNhWEpYaXkxV09QV2JsYzJlL2J0d25PLzNwNFQ5VVJRQ295ZFBQcFRrUGV0QzN4Q1E1L2ZtYlJ6ZC85SXNFWDJNSjJRZ0FsVW55aU0zMy9lWHFtUjkrZGN2L0l4OU1kUHJUNVQrMUVRQXFjOTl2TnUvOWRZcnpvSDk2NG4rU1ozOCs3L1FuRlJJQTZwUGtRUXRubjc3cm5TZXVuSmpvMlovZnVtWDl4WmVtL3hqSVNnQ296MDEzYmp6NVRJTHpvQmZ1WFV0MSt2TUt6LzZrUWdKQWZkWTNocXR1VERCd0x6aDNMY25weisvZnMvRzd4NTMrcEQ0Q1FKV3V2SEY5ZlhJQ2pqOXVKY25wejI5NCtBOTFFZ0NxOU5Teld6ZmVHV0xzUHZTN3pidCs3dlFuVlJJQWFoWGt1dHZwVCtvbEFOVHFGdzl1L3VMQndvL2QvK01MVy8velBRR2dWZ0pBeFlwZmZWOTc2OFlMVG45U0xRR2dZdC85NGZwVHp4WTdmck8xTlZ5ZTRnblZVSW9BVUxIMTlUVG5RWmR6KzA4MkhuWDZrNW9KQUhXNzhzYjE5VUpuY0pJOGxRZ0tFZ0RxOXVReld6ZmRXYUFBRHorMitjTjduZjZrYmdKQTlaSjhWZVNpTHI5aGZjdjJENVVUQUtwMzd3T2I5LzBtNjNuUS9TOXNmZnMybC85VUwyVUF6djNxRTBmOC83bnVhOGNtL0JkaFcrYnQrR3R2MjlqL291dC9FaHN6SHNlTTJmR3NBR2pCRFhlc1AvMWNwb204dFRWY2NZUFRuN1JBQUdqQksrdkRWVGRsV2dUYzhiT04zLzZmeTM5YUlBQTA0c3J2cm05a3VSRndXWXhuRU1GMEFrQWpubmg2NithN1pyOHgrOGp2dCs3NG1kdS9ORUlBYUVlU3I0cmMyZVhYditMMEo4MFFBTnJ4MC9zMzczOW94bTJnRjE0YXJuWDZrNFlJQUUyWjlmbWczNzV0ZmY4THJ2OXBod0RRbE90L3NQN004N1BNNksydDhrK2ZoclFFZ0thOC9NcHc5VHpuUWUrOGQrUGh4d3AvL3d5a0pRQzA1cHZ6bkFkMStVOTdFZ2ZBMHlBbzd2R250bTc5VWVKYnRZOCt2blg3VDl6K1pVYjVud014V0FIUXBPVFBCNzNpQnFjL2FaQUEwS0I3ZnJuNXdNUEp0b0ZlZkduNDFpMHUvMm1RQU5DbWhGdjIzLzdlK2grZC9xUkZBa0NicnI5OS9kbEU1MEV2djhIdFg5b2tBTFRwcFZlR2EyNUpNTGp2K3ZuRy96N3E5Q2R0RWdDYWRjVU42NXVUUjdkbmY5S3dNZ0Z3RXBRTWZ2K0hyZHZ1bm5UejlyRW50cjUzajl1L3pLN1VTRXdmZ09RblZXRnAzNWgyL2U2YjM0bGpqdEZxQzRpVzNYM2Z4b09QTExrTjlOTEx3N1VwN2lKQVdHdWxYd0RNNjUvLzdjWFNMd0dDc2dJQTZKUUFBSFNxV0FBY0JBSVlpZzdEV1FMZ0lCQkFRak1OVlZ0QUFKMFNBSUJPQ1FCQXAwb0d3SDFnb0hObHgrQmNBWEFmR0NDSitjYXBMU0NBVGdrQVFLY0VBS0JUaFFQZ1BqRFFyZUlEY01ZQXVBOE1NTkdzZzlRV0VFQ25CQUNnVStVRFVId1hEQ0MvQ0tOdjNnQzREUUN3dExsSGFQa1ZBQUJGQ0FCQXAwSUVJTUplR0VBMlFZYmU3QUZ3R3dCZ0NSbUc1OXJjL3dCTmV2bVZZZCtsKzB1L2l2cjh5Mys4V1BvbHdKK0YyQUlhd2l5SUFPWVdaOXhGQ1FBQW1lVUlnTnNBQUF2Sk16YXRBQUE2RlNnQWNmYkZBR1lTYXRCbENvQmRJSUNSc2czTVFDc0FBSEtLRllCUWl5T0F0S0tOdUZnQkFDQ2JmQUZ3R3dEZ2lIS095bkFyZ0doTEpJQWtBZzYzY0FFQUlJK3NBYkFMQkxDRHpFTXk0Z29nNEVJSllJcVlZeTFpQUFESUlIY0E3QUlCSEZMKzhSaDBCUkJ6dVFTd2hMQURMV2dBQUpoYmdRQ01YT2FFYlNiQWVDTkhXWkh0Y1NzQWdFNlZDWUJid1FBSGxCcUpvVmNBZG9HQXFnVWZZcUVEQU1COGlnWEFyV0NnYlpGdi8yNnpBZ0RvbEFBQWRLcGtBT3dDQWEyS3YvOHpXQUVBZEt0d0FDd0NnUFpVY2ZrL0ZBOEFBS1dVRDRCRkFOQ1NXaTcvaHdnQkFLQUlBUURvVklnQTJBVUMybERSL3M4UUpBQUE1QmNsQUJZQlFPM3F1dndmNGdRQWdNd0NCY0FpQUtoWGRaZi9RNmdBQUpCVHJBQllCQUExcXZIeWY0Z1dBQUN5Q1JjQWl3Q2dMcFZlL2c4QkF3QkFIaEVEWUJFQTFLTGV5LzhoWmdBQXlDQm9BQ3dDZ1BpcXZ2d2Z3Z1pnUEEwQWltaGcrTVFOUU5obUFvd1hlWlRGRGNCNERYUVlxRXNiWXlkMEFDS1hFK0NJZ2creDBBRVlyNDBhQTFWb1p1QkVEMER3ZmdJY1R2enhGVDBBNHpYVFpDQ3lsa1pOQlFFWVg5R1dmakZBUU9PSFRQekwvNkdLQUFBd2h6b0NZQkVBRk5mWTVmOVFTd0NHZXY0SEJUcFgwYkNxSmdEaldRUUF5VFU1V0dvS2dJMGdvSWoyTm4rMjFSUUFBQktxTEFBV0FVQm1yVjcrRDlVRllOQUFJS09HcC85UVl3QUFTS0xLQUZnRUFCbTBmZmsvVkJxQVFRT0FtVFUvL1lkNkF3REFSQlVId0NJQW1Fa1BsLzlEMVFGWWlBWUFJL1V6THVvT3dFTHQ3ZWVYQ2l4dG9VRlI5ZVgvVUhzQWh2cC9BVUNsR2hnKzFRZGdjRE1BU0tTVHJmOERXZ2pBUWpRQU9LUU9oME1qQVhBekFKaWlxNjMvQXhvSndORFFyd1NJcktWUjAwNEFGbUlSQUJ6UTdVQm9LZ0EyZ29CRjlibjVzNjJwQUF3YUFDeWk1K2svdEJlQW9jVmZFbEJjazRPbHdRQXN4Q0lBdXVYajMyWUFiQVFCTyt0ODgyZGJtd0VZTkFBNFBOTi9XN01CR0RRQU9CVFQvNENXQTdBb0RZRG0rWmkvVnVNQmFMdmV3S3lhSHlDTkIyQ3dFUVQ4aWMyZmc3UWZnRUVEQU5QL1VMb0l3S0FCMERmVC81QjZDY0NpTkFDYTRlTjhPQjBGWU5HcWU5TkFBeGI5SVBkeitUOTBGWUJCQTZBenB2L08rZ3JBb0FIUURkUC9pTG9Md0tBQjBBSFRmNHdlQXpCb0FEVE45QitwMHdBTUdnQ05NdjNINnpjQVM5QUFDTTZIZENGZEIyQ0o4bnQ3UVZoTGZEeDd2dndmT2cvQW9BSFFDdE4vQ2IwSFlOQUFxSi9wdnh3QkdBWU5nSnFaL2tzVGdGZHBBTlRJOUo5Q0FQNU1BNkF1cHY5RUF2QTZHZ0MxTVAybkU0Q0RhUURFWi9vbklRQ0hvQUVRbWVtZmlnQWNtZ1pBVEtaL1FnSndXQm9BMFpqK2FhM3NPZmxqcFY5RGFMZDgvYVFsL2xQN0x0MmYvSlZBejVhN3VqTDlkMllGY0FUTHZZRXNCU0FoMDM4bUFuQmtHZ0FGbWY3ekVZQlJOQUNLTVAxbkpRQmphUUJrWnZyUHpVM2d4U3gzVDNod1d4Z1dzZlNWayttL0VBRllocU5CTUI4WC90bllBbHFHN1NDWWllbWZreFhBOG13SFFVSzJmZkt6QWxqZTBtODdTd0U0aU9sZmhBQk1vZ0V3bmVsZmlpMmdCSmJlQ3hwc0I5RzNLVmRDcHY5MEFwQ01Xd0t3RUJmK3hka0NTc1oyRUl4bitrZGdCWkNZN1NEWW1XMmZPS3dBRXB2eUJyVVVvSG1tZnloV0FIT3hGSURYTXZvRHNnS1lpNlVBSEdENngyUUZNSzhwNjREQlVvRDZUYnlhTWYxbkpRQTUyQTZpVHk3OGd4T0FUQ3dGNklvTC95b0lRRDRUR3pESUFEV1lmZ2ZMOU05R0FIS3pGS0JoTHZ6cklnQUZXQXJRSGhmK05SS0FZbVNBTmhqOTlSS0FrcVkzWUpBQnlrbnlCeXVtZjBIK0VLeWtKRzk5ZnpWR0VhWi9BNndBUXJBVW9DSkdmek1FSUJBWklEaWp2ekVDRUV1U0Jnd3lRR3FwZGhwTi8xQUVJQ0laSUE2anYyRUNFRlNxQmd3eXdMSVNuaTh3L1dNU2dOQmtnQ0tNL2s0SVFBVVNabUJRQWc0djdaRmlvejgrQWFoRDJnWU1Nc0RySmY5ckV0Ty9DZ0pRRXhrZ09hTy9ad0pRbitRWkdKU2dQM1A4QWJuUlh4MEJxSlVNc0J5am53TUVvRzV6WkdCUWdoYk45TXdvbzc5cUF0QUNHV0FIUmorSEl3RHRtQ2tEZ3hMVWFiN0h4QnI5elJDQTFzeVhnVUVKYWpEcjQ4R04vc1lJUUp0bXpjQ2dCUEhNL2JVUVJuK1RCS0JsYzJkZ1VJTFNNbndka05IZk1BRm9YNFlNYkJPRFBMSjlCNXpSM3p3QjZFVzJEQXhLTUkrYzMvMXA5SGRDQUxxVHN3U0RHRXlUK1F1ZnpmM2VDRUNuTW1kZ214aU1rWG5vYnpQNit5UUFYU3VTZ1FQMFlGdVJpWCtBMGQ4ekFXQVlTcGRnV3o4OUtEdnh0NW43REFMQVFTS1U0SUEya2hCaDNCOWc3dk5hQXNBaGhNckFRU0pYSWRTc1A0alJ6eHNKQUR1SlhJTERtYThRa2VmNzRaajc3RUFBR0tYR0V2VE0zR2NNQVdBeFNoQ1p1YzlDQklEbGlVRUVoajVMRXdBU1VJTDh6SDJtRXdBU0U0UDVHUHFrSlFETVNBeW1NL1NaandDUWlSaU1aK2lUaHdCUWhoNjhsb2xQRVFKQUNMMzF3TVFuQWdFZ3FKYVNZTndUa3dCUW1jaGhNT2lwaXdEUW12a0tZYjdUR0FFQTZOUnE2UmNBUUJrQ0FOQXBBUURvbEFBQWRFb0FBRG9sQUFDZEVnQ0FUZ2tBUUtjRUFLQlRBZ0RRS1FFQTZKUUFBSFJLQUFBNkpRQUFuUklBZ0U0SkFFQ25CQUNnVXdJQTBDa0JBT2lVQUFCMFNnQUFPaVVBQUowU0FJQk9DUUJBcC80ZkhjVHBpZDRtZGxjQUFBQUFTVVZPUks1Q1lJST0iLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9XX0=">
+<meta name="theme-color" content="#241533">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum:#241533;
+    --plum-deep:#170D22;
+    --gold:#E8B647;
+    --coral:#FF6F91;
+    --cream:#F5EFE6;
+    --line: rgba(245,239,230,0.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 15% -10%, rgba(255,111,145,0.16), transparent 60%),
+      radial-gradient(900px 500px at 100% 10%, rgba(232,182,71,0.12), transparent 55%),
+      var(--plum-deep);
+    color:var(--cream);
+    font-family:'Space Grotesk', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px;}
+
+  /* ---------- HERO ---------- */
+  header.hero{padding:72px 0 48px;text-align:center;position:relative;}
+  .badge{
+    display:inline-block;
+    padding:6px 18px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:28px;
+  }
+  h1.namecard{
+    font-family:'Bebas Neue', sans-serif;
+    font-size:clamp(64px,14vw,140px);
+    line-height:0.9;
+    margin:0;
+    letter-spacing:0.02em;
+    background:linear-gradient(180deg, var(--cream) 0%, var(--gold) 65%, var(--coral) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 6px 30px rgba(232,182,71,0.25));
+  }
+  .tagline{
+    font-size:18px;
+    max-width:520px;
+    margin:20px auto 0;
+    color:rgba(245,239,230,0.75);
+  }
+
+  /* ---------- HYPE STICKERS ---------- */
+  .stickers{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+    margin-top:36px;
+  }
+  .sticker{
+    font-size:14px;
+    padding:10px 16px;
+    border-radius:999px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid var(--line);
+    position:relative;
+    transform:rotate(var(--r,0deg));
+    transition:transform .25s ease, background .25s ease;
+  }
+  .sticker:nth-child(odd){--r:-2deg;}
+  .sticker:nth-child(even){--r:2deg;}
+  .sticker:hover{transform:rotate(0deg) scale(1.05);background:rgba(232,182,71,0.14);}
+
+  /* ---------- SECTION LABELS ---------- */
+  .eyebrow{
+    font-size:12px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--coral);
+    margin-bottom:10px;
+  }
+  section{padding:56px 0;border-top:1px solid var(--line);}
+  h2{
+    font-family:'Bebas Neue', sans-serif;
+    font-size:clamp(32px,5vw,48px);
+    letter-spacing:0.01em;
+    margin:0 0 28px;
+  }
+
+  /* ---------- TIKTOK GRID ---------- */
+  .tiktok-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:24px;
+  }
+  .tiktok-card{
+    background:rgba(255,255,255,0.03);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:14px;
+    overflow:hidden;
+  }
+  .tiktok-card blockquote{margin:0;}
+
+  /* ---------- DISCORD CARD ---------- */
+  .discord-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+    background:linear-gradient(135deg, rgba(255,111,145,0.14), rgba(232,182,71,0.08));
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:28px 32px;
+  }
+  .discord-card .handle{
+    font-family:'Bebas Neue', sans-serif;
+    font-size:32px;
+    letter-spacing:0.02em;
+  }
+  .discord-card p{margin:6px 0 0;color:rgba(245,239,230,0.7);font-size:14px;}
+  .btn{
+    display:inline-block;
+    padding:12px 22px;
+    border-radius:999px;
+    background:var(--gold);
+    color:var(--plum-deep);
+    font-weight:600;
+    text-decoration:none;
+    font-size:14px;
+    transition:transform .2s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+
+  /* ---------- LINKS ---------- */
+  .links-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:16px;
+  }
+  .link-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 18px;
+    text-decoration:none;
+    color:var(--cream);
+    transition:transform .2s ease, background .2s ease;
+  }
+  .link-card:hover{transform:translateY(-2px);background:rgba(232,182,71,0.1);}
+  .link-card .link-name{font-weight:600;font-size:15px;}
+  .link-card .arrow{color:var(--gold);}
+
+  /* ---------- FOOTER / ADMIN ---------- */
+  footer{
+    padding:40px 0 60px;
+    text-align:center;
+    color:rgba(245,239,230,0.35);
+    font-size:12px;
+  }
+  #admin-gear{
+    position:fixed;
+    bottom:18px;
+    right:18px;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    background:rgba(255,255,255,0.04);
+    color:var(--cream);
+    cursor:pointer;
+    font-size:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0.5;
+    transition:opacity .2s ease;
+  }
+  #admin-gear:hover{opacity:1;}
+
+  #admin-panel{
+    position:fixed;
+    inset:0;
+    background:rgba(10,6,15,0.7);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    z-index:50;
+  }
+  #admin-panel.open{display:flex;}
+  .panel-box{
+    background:var(--plum);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:28px;
+    max-width:420px;
+    width:100%;
+    max-height:85vh;
+    overflow-y:auto;
+  }
+  .panel-box h3{margin-top:0;font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:0.02em;}
+  .panel-box input, .panel-box textarea{
+    width:100%;
+    background:rgba(255,255,255,0.05);
+    border:1px solid var(--line);
+    color:var(--cream);
+    border-radius:8px;
+    padding:10px 12px;
+    font-family:inherit;
+    font-size:14px;
+    margin-bottom:12px;
+  }
+  .panel-box label{font-size:12px;color:rgba(245,239,230,0.6);display:block;margin-bottom:4px;}
+  .panel-row{display:flex;gap:10px;justify-content:flex-end;margin-top:8px;}
+  .btn-ghost{
+    background:transparent;
+    border:1px solid var(--line);
+    color:var(--cream);
+    padding:10px 18px;
+    border-radius:999px;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:13px;
+  }
+  .btn-solid{
+    background:var(--gold);
+    border:none;
+    color:var(--plum-deep);
+    padding:10px 18px;
+    border-radius:999px;
+    cursor:pointer;
+    font-weight:600;
+    font-family:inherit;
+    font-size:13px;
+  }
+  #status-msg{font-size:12px;color:var(--coral);min-height:16px;}
+  .panel-box select{
+    width:100%;
+    background:rgba(255,255,255,0.05);
+    border:1px solid var(--line);
+    color:var(--cream);
+    border-radius:8px;
+    padding:10px 12px;
+    font-family:inherit;
+    font-size:14px;
+    margin-bottom:12px;
+  }
+  .panel-box h4{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    color:var(--gold);
+    margin:20px 0 10px;
+    border-top:1px solid var(--line);
+    padding-top:16px;
+  }
+  .panel-box h4:first-of-type{border-top:none;padding-top:0;margin-top:0;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge" id="badge-text">Profil officiel</span>
+    <img id="profile-pic" src="" alt="" style="display:none;width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);margin-bottom:20px;"/>
+    <h1 class="namecard" id="pseudo">MOA.26220</h1>
+    <p class="tagline" id="tagline">L'algorithme la connaît déjà. Toi, tu es juste en retard.</p>
+    <div class="stickers" id="stickers">
+      <span class="sticker">👑 la référence</span>
+      <span class="sticker">🔥 jamais hors-jeu</span>
+      <span class="sticker">✨ main character energy</span>
+      <span class="sticker">🏆 goat officieux</span>
+    </div>
+    <button id="share-btn" style="margin-top:24px;background:none;border:1px solid var(--line);color:var(--cream);padding:9px 18px;border-radius:999px;font-family:inherit;font-size:13px;cursor:pointer;">🔗 Partager ce profil</button>
+  </div>
+</header>
+
+<section id="videos">
+  <div class="wrap">
+    <div class="eyebrow">Fyp direct</div>
+    <h2>Les vidéos à voir absolument</h2>
+    <div class="tiktok-grid" id="tiktok-grid"></div>
+  </div>
+</section>
+
+<section id="discord">
+  <div class="wrap">
+    <div class="eyebrow">Le squad</div>
+    <h2>Rejoins-la</h2>
+    <div class="discord-card">
+      <div>
+        <div class="handle" id="discord-handle">Moa.26220</div>
+        <p id="discord-desc">Le serveur où tout se passe. Ne reste pas spectateur.</p>
+      </div>
+      <a class="btn" id="discord-btn" href="https://discord.com/users/Moa.26220" target="_blank">Ouvrir Discord</a>
+    </div>
+  </div>
+</section>
+
+<section id="links">
+  <div class="wrap">
+    <div class="eyebrow">Ailleurs</div>
+    <h2>Mes liens</h2>
+    <div class="links-grid" id="links-grid">
+      <p id="links-empty" style="color:rgba(245,239,230,0.4);font-size:14px;">Aucun lien ajouté pour l'instant.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="footer-text">
+  Page officielle de MOA.26220 — pas de copie, y'a qu'un seul original.
+</footer>
+<div id="visit-counter" style="text-align:center;font-size:11px;color:rgba(245,239,230,0.35);padding-bottom:24px;"></div>
+
+<div id="admin-gear" title="Mode admin">⚙</div>
+
+<div id="admin-panel">
+  <div class="panel-box" id="panel-content">
+    <!-- filled by JS -->
+  </div>
+</div>
+
+<script async id="tiktok-embed-script" src="https://www.tiktok.com/embed.js"></script>
+<script>
+(function(){
+  const ADMIN_CODE = "1979";
+  const gear = document.getElementById('admin-gear');
+  const panel = document.getElementById('admin-panel');
+  const content = document.getElementById('panel-content');
+  let unlocked = false;
+
+  // ---------- Installation en app (PWA) ----------
+  let deferredInstallPrompt = null;
+  window.addEventListener('beforeinstallprompt', (e)=>{
+    e.preventDefault();
+    deferredInstallPrompt = e;
+  });
+  if('serviceWorker' in navigator){
+    window.addEventListener('load', ()=>{
+      const swCode = `
+        const CACHE_NAME = 'moa-site-cache-v1';
+        self.addEventListener('install', e => { self.skipWaiting(); });
+        self.addEventListener('activate', e => { self.clients.claim(); });
+        self.addEventListener('fetch', event => {
+          event.respondWith(
+            caches.match(event.request).then(cached => {
+              const fetchPromise = fetch(event.request).then(res => {
+                if(event.request.method === 'GET' && res && res.ok){
+                  caches.open(CACHE_NAME).then(cache => cache.put(event.request, res.clone()));
+                }
+                return res;
+              }).catch(() => cached);
+              return cached || fetchPromise;
+            })
+          );
+        });
+      `;
+      const blob = new Blob([swCode], { type: 'application/javascript' });
+      const swUrl = URL.createObjectURL(blob);
+      navigator.serviceWorker.register(swUrl).catch(()=>{});
+    });
+  }
+
+  const DISCORD_CLIENT_ID = "1524211118334284018";
+  const DISCORD_ALLOWED_USERNAME = "moa.26220";
+
+  function getRedirectUri(){
+    return window.location.origin + window.location.pathname;
+  }
+
+  function initiateDiscordLogin(){
+    const redirect = encodeURIComponent(getRedirectUri());
+    const url = `https://discord.com/api/oauth2/authorize?client_id=${DISCORD_CLIENT_ID}&redirect_uri=${redirect}&response_type=token&scope=identify`;
+    window.location.href = url;
+  }
+
+  async function checkDiscordCallback(){
+    if(!window.location.hash.includes('access_token')) return false;
+    const params = new URLSearchParams(window.location.hash.slice(1));
+    const token = params.get('access_token');
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+    if(!token) return false;
+
+    panel.classList.add('open');
+    content.innerHTML = `<h3>Connexion Discord</h3><p style="font-size:13px;color:rgba(245,239,230,0.7);">Vérification de ton compte...</p>`;
+
+    try{
+      const res = await fetch('https://discord.com/api/users/@me', {
+        headers: { Authorization: `Bearer ${token}` }
+      });
+      if(!res.ok) throw new Error('bad response');
+      const user = await res.json();
+      const username = (user.username || '').toLowerCase();
+      if(username === DISCORD_ALLOWED_USERNAME){
+        unlocked = true;
+        try{ localStorage.setItem('moa-admin-authed', 'true'); }catch(e){}
+        renderEditor();
+      } else {
+        content.innerHTML = `<h3>Accès refusé</h3><p style="font-size:13px;color:rgba(245,239,230,0.7);">Ce compte Discord (${user.username}) n'est pas autorisé.</p><div class="panel-row"><button class="btn-ghost" id="cancel-btn">Fermer</button></div>`;
+        document.getElementById('cancel-btn').onclick = closePanel;
+      }
+    }catch(e){
+      content.innerHTML = `<h3>Erreur</h3><p style="font-size:13px;color:rgba(245,239,230,0.7);">Impossible de vérifier ton compte Discord. Réessaie.</p><div class="panel-row"><button class="btn-ghost" id="cancel-btn">Fermer</button></div>`;
+      document.getElementById('cancel-btn').onclick = closePanel;
+    }
+    return true;
+  }
+
+  function renderLogin(){
+    content.innerHTML = `
+      <h3>Mode admin</h3>
+      <button class="btn-solid" id="discord-login-btn" style="width:100%;margin-bottom:16px;background:#5865F2;color:#fff;">Se connecter avec Discord</button>
+      <p style="font-size:11px;color:rgba(245,239,230,0.4);text-align:center;margin:-8px 0 16px;">— ou —</p>
+      <label for="code-input">Code d'accès</label>
+      <input type="password" id="code-input" placeholder="••••" maxlength="8" />
+      <div id="status-msg"></div>
+      <div class="panel-row">
+        <button class="btn-ghost" id="cancel-btn">Annuler</button>
+        <button class="btn-solid" id="confirm-btn">Valider</button>
+      </div>
+    `;
+    document.getElementById('discord-login-btn').onclick = initiateDiscordLogin;
+    document.getElementById('cancel-btn').onclick = closePanel;
+    document.getElementById('confirm-btn').onclick = checkCode;
+    document.getElementById('code-input').addEventListener('keydown', e=>{
+      if(e.key === 'Enter') checkCode();
+    });
+  }
+
+  function checkCode(){
+    const val = document.getElementById('code-input').value;
+    if(val === ADMIN_CODE){
+      unlocked = true;
+      renderEditor();
+    } else {
+      document.getElementById('status-msg').textContent = "Code incorrect.";
+    }
+  }
+
+  const THEMES = {
+    plum:   { plum:'#241533', plumDeep:'#170D22', gold:'#E8B647', coral:'#FF6F91', cream:'#F5EFE6', label:'Prune (défaut)' },
+    ocean:  { plum:'#0E2A3D', plumDeep:'#081A26', gold:'#5AD1E6', coral:'#7EE8C7', cream:'#EAF7F9', label:'Océan' },
+    sunset: { plum:'#3D1A1A', plumDeep:'#240F0F', gold:'#FFB347', coral:'#FF5C5C', cream:'#FFF3E6', label:'Coucher de soleil' },
+    mono:   { plum:'#1C1C1C', plumDeep:'#101010', gold:'#E8E8E8', coral:'#A0A0A0', cream:'#F5F5F5', label:'Mono' },
+  };
+
+  function applyTheme(name){
+    const t = THEMES[name] || THEMES.plum;
+    const root = document.documentElement.style;
+    root.setProperty('--plum', t.plum);
+    root.setProperty('--plum-deep', t.plumDeep);
+    root.setProperty('--gold', t.gold);
+    root.setProperty('--coral', t.coral);
+    root.setProperty('--cream', t.cream);
+  }
+
+  function reloadTiktokEmbeds(){
+    const old = document.getElementById('tiktok-embed-script');
+    if(old) old.remove();
+    const s = document.createElement('script');
+    s.id = 'tiktok-embed-script';
+    s.src = 'https://www.tiktok.com/embed.js';
+    document.body.appendChild(s);
+  }
+
+  function renderVideosOnPage(urls){
+    const grid = document.getElementById('tiktok-grid');
+    const cleaned = (urls||[]).filter(Boolean);
+    if(!cleaned.length){
+      grid.innerHTML = `<p style="color:rgba(245,239,230,0.4);font-size:14px;">Aucune vidéo ajoutée pour l'instant.</p>`;
+      return;
+    }
+    grid.innerHTML = cleaned.map(url => `
+      <div class="tiktok-card">
+        <blockquote class="tiktok-embed" cite="${url}" data-video-id="" style="max-width:100%;min-width:260px;">
+          <section><a target="_blank" href="${url}">Voir sur TikTok</a></section>
+        </blockquote>
+      </div>
+    `).join('');
+    reloadTiktokEmbeds();
+  }
+
+  // ---------- Stockage local (fonctionne une fois le site hébergé, contrairement à window.storage) ----------
+  const siteStorage = {
+    async get(key){
+      try{
+        const val = localStorage.getItem(key);
+        return val === null ? null : { value: val };
+      }catch(e){ return null; }
+    },
+    async set(key, value){
+      try{
+        localStorage.setItem(key, value);
+        return { key, value };
+      }catch(e){ return null; }
+    }
+  };
+
+  let editLinks = [];
+  let editVideos = [];
+
+  async function renderEditor(){
+    let saved = {};
+    try{
+      const r = await siteStorage.get('moa-site-content');
+      if(r && r.value) saved = JSON.parse(r.value);
+    }catch(e){ /* no saved content yet */ }
+
+    const pseudo = saved.pseudo || document.getElementById('pseudo').textContent;
+    const badgeText = saved.badgeText || document.getElementById('badge-text').textContent;
+    const profilePic = saved.profilePic || '';
+    const tagline = saved.tagline || document.getElementById('tagline').textContent;
+    const stickersEls = Array.from(document.querySelectorAll('#stickers .sticker'));
+    const stickerText = saved.stickers || stickersEls.map(s=>s.textContent.trim()).join('\n');
+    const theme = saved.theme || 'plum';
+    const discordHandle = saved.discordHandle || document.getElementById('discord-handle').textContent;
+    const discordDesc = saved.discordDesc || document.getElementById('discord-desc').textContent;
+    const discordUrl = saved.discordUrl || document.getElementById('discord-btn').href;
+    const footerText = saved.footerText || document.getElementById('footer-text').textContent.trim();
+    editLinks = Array.isArray(saved.links) ? saved.links.slice() : [];
+    editVideos = Array.isArray(saved.videos) ? saved.videos.slice() : [
+      'https://vm.tiktok.com/ZNRE6cF5H/',
+      'https://vm.tiktok.com/ZNREMLJaS/'
+    ];
+
+    const themeOptions = Object.entries(THEMES).map(([key,t])=>
+      `<option value="${key}" ${key===theme?'selected':''}>${t.label}</option>`
+    ).join('');
+
+    content.innerHTML = `
+      <h3>Éditer le site</h3>
+
+      <h4>Profil</h4>
+      <label for="pseudo-input">Pseudo affiché</label>
+      <input type="text" id="pseudo-input" value="${pseudo.replace(/"/g,'&quot;')}" />
+      <label for="badge-input">Badge (au-dessus du pseudo)</label>
+      <input type="text" id="badge-input" value="${badgeText.replace(/"/g,'&quot;')}" />
+      <label for="profilepic-input">URL photo de profil (optionnel)</label>
+      <input type="text" id="profilepic-input" placeholder="https://..." value="${profilePic.replace(/"/g,'&quot;')}" />
+      <label for="tagline-input">Phrase d'accroche</label>
+      <textarea id="tagline-input" rows="2">${tagline}</textarea>
+      <label for="stickers-input">Phrases hype (une par ligne)</label>
+      <textarea id="stickers-input" rows="4">${stickerText}</textarea>
+
+      <h4>Thème de couleur</h4>
+      <label for="theme-select">Choisir un thème</label>
+      <select id="theme-select">${themeOptions}</select>
+
+      <h4>Vidéos TikTok</h4>
+      <div id="videos-editor-list"></div>
+      <div class="panel-row" style="justify-content:flex-start;margin-bottom:12px;">
+        <button class="btn-ghost" id="add-video-btn">+ Ajouter une vidéo</button>
+      </div>
+
+      <h4>Discord</h4>
+      <label for="discord-handle-input">Pseudo affiché</label>
+      <input type="text" id="discord-handle-input" value="${discordHandle.replace(/"/g,'&quot;')}" />
+      <label for="discord-desc-input">Description</label>
+      <input type="text" id="discord-desc-input" value="${discordDesc.replace(/"/g,'&quot;')}" />
+      <label for="discord-url-input">Lien Discord</label>
+      <input type="text" id="discord-url-input" value="${discordUrl.replace(/"/g,'&quot;')}" />
+
+      <h4>Liens</h4>
+      <div id="links-editor-list"></div>
+      <div class="panel-row" style="justify-content:flex-start;margin-bottom:12px;">
+        <button class="btn-ghost" id="add-link-btn">+ Ajouter un lien</button>
+      </div>
+
+      <h4>Footer</h4>
+      <label for="footer-input">Texte du bas de page</label>
+      <input type="text" id="footer-input" value="${footerText.replace(/"/g,'&quot;')}" />
+
+      <h4>Application</h4>
+      <p style="font-size:12px;color:rgba(245,239,230,0.6);margin:0 0 10px;">Installe le site comme une vraie app sur cet appareil, ou génère un fichier .apk à partager.</p>
+      <div class="panel-row" style="justify-content:flex-start;gap:10px;margin-bottom:20px;">
+        <button class="btn-ghost" id="install-app-btn">📲 Installer sur cet appareil</button>
+        <button class="btn-ghost" id="apk-btn">⬇️ Générer un .apk</button>
+      </div>
+
+      <div id="status-msg"></div>
+      <div class="panel-row" style="justify-content:space-between;">
+        <button class="btn-ghost" id="logout-btn" style="color:var(--coral);border-color:var(--coral);">Se déconnecter</button>
+        <div style="display:flex;gap:10px;">
+          <button class="btn-ghost" id="cancel-btn">Fermer</button>
+          <button class="btn-solid" id="save-btn">Enregistrer</button>
+        </div>
+      </div>
+    `;
+    renderLinksEditorList();
+    renderVideosEditorList();
+    document.getElementById('add-link-btn').onclick = ()=>{
+      editLinks.push({name:'', url:''});
+      renderLinksEditorList();
+    };
+    document.getElementById('add-video-btn').onclick = ()=>{
+      editVideos.push('');
+      renderVideosEditorList();
+    };
+    document.getElementById('cancel-btn').onclick = closePanel;
+    document.getElementById('save-btn').onclick = saveContent;
+    document.getElementById('logout-btn').onclick = ()=>{
+      unlocked = false;
+      try{ localStorage.removeItem('moa-admin-authed'); }catch(e){}
+      closePanel();
+    };
+    document.getElementById('install-app-btn').onclick = async ()=>{
+      if(deferredInstallPrompt){
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        document.getElementById('status-msg').style.color = '#8fd19e';
+        document.getElementById('status-msg').textContent = choice.outcome === 'accepted' ? "App installée ✓" : "Installation annulée.";
+      } else {
+        document.getElementById('status-msg').textContent = "Ton navigateur a déjà proposé l'install, ou ne la supporte pas ici (essaie Chrome Android). Sinon utilise le bouton .apk à côté.";
+      }
+    };
+    document.getElementById('apk-btn').onclick = ()=>{
+      const siteUrl = encodeURIComponent(window.location.href.split('#')[0]);
+      window.open(`https://www.pwabuilder.com/reportcard?site=${siteUrl}`, '_blank');
+    };
+  }
+
+  function renderVideosEditorList(){
+    const wrap = document.getElementById('videos-editor-list');
+    if(!editVideos.length){
+      wrap.innerHTML = `<p style="font-size:12px;color:rgba(245,239,230,0.4);margin:0 0 10px;">Aucune vidéo pour l'instant.</p>`;
+      return;
+    }
+    wrap.innerHTML = editVideos.map((url,i)=>`
+      <div style="display:flex;gap:8px;margin-bottom:8px;align-items:center;">
+        <input type="text" placeholder="https://vm.tiktok.com/..." value="${(url||'').replace(/"/g,'&quot;')}" data-idx="${i}" class="video-url-input" style="margin-bottom:0;flex:1;">
+        <button class="btn-ghost remove-video-btn" data-idx="${i}" style="padding:8px 12px;">✕</button>
+      </div>
+    `).join('');
+    wrap.querySelectorAll('.video-url-input').forEach(inp=>{
+      inp.addEventListener('input', e=>{
+        editVideos[+e.target.dataset.idx] = e.target.value;
+      });
+    });
+    wrap.querySelectorAll('.remove-video-btn').forEach(btn=>{
+      btn.addEventListener('click', e=>{
+        editVideos.splice(+e.currentTarget.dataset.idx, 1);
+        renderVideosEditorList();
+      });
+    });
+  }
+
+  function renderLinksEditorList(){
+    const wrap = document.getElementById('links-editor-list');
+    if(!editLinks.length){
+      wrap.innerHTML = `<p style="font-size:12px;color:rgba(245,239,230,0.4);margin:0 0 10px;">Aucun lien pour l'instant.</p>`;
+      return;
+    }
+    wrap.innerHTML = editLinks.map((l,i)=>`
+      <div style="display:flex;gap:8px;margin-bottom:8px;align-items:center;">
+        <input type="text" placeholder="Nom" value="${(l.name||'').replace(/"/g,'&quot;')}" data-idx="${i}" class="link-name-input" style="margin-bottom:0;flex:1;">
+        <input type="text" placeholder="https://..." value="${(l.url||'').replace(/"/g,'&quot;')}" data-idx="${i}" class="link-url-input" style="margin-bottom:0;flex:2;">
+        <button class="btn-ghost" data-idx="${i}" style="padding:8px 12px;" class="remove-link-btn">✕</button>
+      </div>
+    `).join('');
+
+    wrap.querySelectorAll('.link-name-input').forEach(inp=>{
+      inp.addEventListener('input', e=>{
+        editLinks[+e.target.dataset.idx].name = e.target.value;
+      });
+    });
+    wrap.querySelectorAll('.link-url-input').forEach(inp=>{
+      inp.addEventListener('input', e=>{
+        editLinks[+e.target.dataset.idx].url = e.target.value;
+      });
+    });
+    wrap.querySelectorAll('button[data-idx]').forEach(btn=>{
+      btn.addEventListener('click', e=>{
+        editLinks.splice(+e.currentTarget.dataset.idx, 1);
+        renderLinksEditorList();
+      });
+    });
+  }
+
+  function renderLinksOnPage(links){
+    const grid = document.getElementById('links-grid');
+    const cleaned = (links||[]).filter(l=>l.name && l.url);
+    if(!cleaned.length){
+      grid.innerHTML = `<p id="links-empty" style="color:rgba(245,239,230,0.4);font-size:14px;">Aucun lien ajouté pour l'instant.</p>`;
+      return;
+    }
+    grid.innerHTML = cleaned.map(l=>{
+      let safeUrl = l.url.trim();
+      if(!/^https?:\/\//i.test(safeUrl)) safeUrl = 'https://' + safeUrl;
+      return `<a class="link-card" href="${safeUrl}" target="_blank" rel="noopener">
+        <span class="link-name">${l.name}</span>
+        <span class="arrow">→</span>
+      </a>`;
+    }).join('');
+  }
+
+  async function saveContent(){
+    const pseudo = document.getElementById('pseudo-input').value.trim();
+    const badgeText = document.getElementById('badge-input').value.trim();
+    const profilePic = document.getElementById('profilepic-input').value.trim();
+    const tagline = document.getElementById('tagline-input').value.trim();
+    const stickerLines = document.getElementById('stickers-input').value
+      .split('\n').map(s=>s.trim()).filter(Boolean);
+    const theme = document.getElementById('theme-select').value;
+    const discordHandle = document.getElementById('discord-handle-input').value.trim();
+    const discordDesc = document.getElementById('discord-desc-input').value.trim();
+    const discordUrl = document.getElementById('discord-url-input').value.trim();
+    const footerText = document.getElementById('footer-input').value.trim();
+    const cleanedLinks = editLinks.filter(l=>l.name && l.url);
+    const cleanedVideos = editVideos.filter(Boolean);
+
+    if(pseudo) document.getElementById('pseudo').textContent = pseudo;
+    if(badgeText) document.getElementById('badge-text').textContent = badgeText;
+    const picEl = document.getElementById('profile-pic');
+    if(profilePic){ picEl.src = profilePic; picEl.style.display = 'inline-block'; }
+    else { picEl.style.display = 'none'; picEl.src = ''; }
+    document.getElementById('tagline').textContent = tagline || document.getElementById('tagline').textContent;
+    const stickerWrap = document.getElementById('stickers');
+    if(stickerLines.length){
+      stickerWrap.innerHTML = stickerLines.map(s=>`<span class="sticker">${s}</span>`).join('');
+    }
+    applyTheme(theme);
+    if(discordHandle) document.getElementById('discord-handle').textContent = discordHandle;
+    if(discordDesc) document.getElementById('discord-desc').textContent = discordDesc;
+    if(discordUrl) document.getElementById('discord-btn').href = discordUrl;
+    if(footerText) document.getElementById('footer-text').textContent = footerText;
+    renderLinksOnPage(cleanedLinks);
+    renderVideosOnPage(cleanedVideos);
+
+    try{
+      await siteStorage.set('moa-site-content', JSON.stringify({
+        pseudo: document.getElementById('pseudo').textContent,
+        badgeText: document.getElementById('badge-text').textContent,
+        profilePic,
+        tagline: document.getElementById('tagline').textContent,
+        stickers: stickerLines.join('\n'),
+        theme,
+        discordHandle: document.getElementById('discord-handle').textContent,
+        discordDesc: document.getElementById('discord-desc').textContent,
+        discordUrl: document.getElementById('discord-btn').href,
+        footerText: document.getElementById('footer-text').textContent.trim(),
+        links: cleanedLinks,
+        videos: cleanedVideos
+      }));
+      document.getElementById('status-msg').style.color = '#8fd19e';
+      document.getElementById('status-msg').textContent = "Enregistré ✓";
+    }catch(e){
+      document.getElementById('status-msg').textContent = "Erreur lors de l'enregistrement.";
+    }
+  }
+
+  function closePanel(){
+    panel.classList.remove('open');
+  }
+
+  gear.addEventListener('click', ()=>{
+    panel.classList.add('open');
+    if(unlocked || localStorage.getItem('moa-admin-authed') === 'true'){
+      unlocked = true;
+      renderEditor();
+    } else {
+      renderLogin();
+    }
+  });
+
+  // Load any saved content on page load
+  (async function loadSaved(){
+    await checkDiscordCallback();
+    try{
+      const r = await siteStorage.get('moa-site-content');
+      if(r && r.value){
+        const data = JSON.parse(r.value);
+        if(data.pseudo) document.getElementById('pseudo').textContent = data.pseudo;
+        if(data.badgeText) document.getElementById('badge-text').textContent = data.badgeText;
+        if(data.profilePic){
+          const picEl = document.getElementById('profile-pic');
+          picEl.src = data.profilePic;
+          picEl.style.display = 'inline-block';
+        }
+        if(data.tagline) document.getElementById('tagline').textContent = data.tagline;
+        if(data.stickers){
+          const lines = data.stickers.split('\n').map(s=>s.trim()).filter(Boolean);
+          if(lines.length){
+            document.getElementById('stickers').innerHTML = lines.map(s=>`<span class="sticker">${s}</span>`).join('');
+          }
+        }
+        if(data.theme) applyTheme(data.theme);
+        if(data.discordHandle) document.getElementById('discord-handle').textContent = data.discordHandle;
+        if(data.discordDesc) document.getElementById('discord-desc').textContent = data.discordDesc;
+        if(data.discordUrl) document.getElementById('discord-btn').href = data.discordUrl;
+        if(data.footerText) document.getElementById('footer-text').textContent = data.footerText;
+        if(data.links) renderLinksOnPage(data.links);
+        renderVideosOnPage(Array.isArray(data.videos) ? data.videos : [
+          'https://vm.tiktok.com/ZNRE6cF5H/',
+          'https://vm.tiktok.com/ZNREMLJaS/'
+        ]);
+      } else {
+        renderVideosOnPage([
+          'https://vm.tiktok.com/ZNRE6cF5H/',
+          'https://vm.tiktok.com/ZNREMLJaS/'
+        ]);
+      }
+    }catch(e){
+      renderVideosOnPage([
+        'https://vm.tiktok.com/ZNRE6cF5H/',
+        'https://vm.tiktok.com/ZNREMLJaS/'
+      ]);
+    }
+  })();
+
+  // ---------- Compteur de visites ----------
+  try{
+    const count = (parseInt(localStorage.getItem('moa-visit-count') || '0', 10)) + 1;
+    localStorage.setItem('moa-visit-count', String(count));
+    document.getElementById('visit-counter').textContent = `👁️ ${count} visite${count>1?'s':''} depuis cet appareil`;
+  }catch(e){}
+
+  // ---------- Bouton de partage ----------
+  document.getElementById('share-btn').addEventListener('click', async ()=>{
+    const url = window.location.href.split('#')[0];
+    const shareData = { title: document.getElementById('pseudo').textContent, text: document.getElementById('tagline').textContent, url };
+    if(navigator.share){
+      try{ await navigator.share(shareData); }catch(e){}
+    } else {
+      try{
+        await navigator.clipboard.writeText(url);
+        const btn = document.getElementById('share-btn');
+        const original = btn.textContent;
+        btn.textContent = '✓ Lien copié !';
+        setTimeout(()=>{ btn.textContent = original; }, 2000);
+      }catch(e){}
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
